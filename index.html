@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио веб-разработчика foxdevtime. Разработка сайтов, веб-приложений на JavaScript, Python. Закажите уникальный проект в стиле терминала.">
+    <title>foxdevtime :: portfolio_vT</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&family=VT323&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦊</text></svg>">
+</head>
+<body data-theme="orange">
+
+    <header id="header">
+        <div class="container header-container">
+            <div class="logo-container">
+                <pre class="logo-ascii">
+  /\_/\
+ ( o.o )
+  > ^ <
+foxdevtime<span class="cursor logo-cursor">_</span>
+                </pre>
+            </div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#hero"><span>></span> home</a></li>
+                    <li><a href="#portfolio"><span>></span> projects</a></li>
+                    <li><a href="#reviews"><span>></span> testimonials</a></li>
+                    <li><a href="#contact"><span>></span> contact</a></li>
+                </ul>
+            </nav>
+            <button id="theme-switcher" class="theme-button" title="Change theme">🎨</button>
+            <button id="mobile-menu-toggle" class="mobile-menu-button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section section">
+            <div class="container" data-aos="fade-up">
+                <h1 class="terminal-command-header" id="hero-typewriter-container">> <span id="typewriter-text"></span><span class="cursor large-cursor" id="typewriter-cursor">_</span></h1>
+                <p class="subtitle">Transforming ideas into digital reality..</p>
+                <a href="https://github.com/foxdevtime" target="_blank" rel="noopener noreferrer" class="button">> view_github</a>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section section">
+            <div class="container">
+                <h2 class="terminal-command-header" data-aos="fade-right">> ls projects<span class="cursor">_</span></h2>
+                <div id="portfolio-grid-container" class="portfolio-grid">
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews-section section">
+            <div class="container">
+                <h2 class="terminal-command-header" data-aos="fade-right">> cat /var/log/reviews.log<span class="cursor">_</span></h2>
+                <div id="reviews-container" class="reviews-grid">
+                    <p class="loading-reviews">Fetching reviews<span class="dot-pulse">...</span></p>
+                </div>
+                <div id="reviews-actions" class="reviews-actions" data-aos="fade-up">
+                    <button id="more-reviews-button" class="button" style="display: none;">> show_more_reviews</button>
+                    <a href="https://t.me/foxeshop_bot" target="_blank" class="button button-secondary">> leave_a_review</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section">
+             <div class="container" data-aos="zoom-in">
+                <h2 class="terminal-command-header">> contact --send-message<span class="cursor">_</span></h2>
+                 <p>Ready to discuss your project or have a question? Reach out!</p>
+                 <div class="contact-methods">
+                    <p><span class="prompt-char">&gt;</span> Telegram: <a href="https://t.me/lbtllsc">@lbtllsc</a> (for projects and feedback)</p>
+                    <p><span class="prompt-char">&gt;</span> GitHub: <a href="https://github.com/foxdevtime" target="_blank">github.com/foxdevtime</a></p>
+                    <a href="https://t.me/foxeshop_bot" target="_blank" class="button">> create_a_ticket</a>
+                 </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-status">
+                    <span>[system_status: <span class="status-ok">ONLINE</span>]</span>
+                    <span>[uptime: <span id="site-uptime">calculating...</span>]</span> 
+                    <span>[load_avg: 0.15, 0.20, 0.10]</span>
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/foxdevtime" target="_blank" rel="noopener noreferrer" title="GitHub">> gh_profile</a>
+                    <a href="https://t.me/lbtllsc" target="_blank" rel="noopener noreferrer" title="Telegram">> tg_profile</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span id="current-year-footer"></span> foxdevtime :: session_active</p>
+                <p class="last-commit-info">Last commit: <span id="last-commit-date">fetching...</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-name" aria-hidden="true">
+        <div class="modal-content terminal-look">
+            <button class="modal-close-button" aria-label="Close project details window">× close_window</button>
+            <div class="modal-header">
+                <h3 id="modal-project-name"></h3>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img id="modal-project-image" src="" alt="Project Screenshot">
+                </div>
+                <p id="modal-project-description"></p>
+                <h4>> Technologies_used:</h4>
+                <div id="modal-project-tech" class="tech-tags"></div>
+                <h4>> Links:</h4>
+                <div id="modal-project-links">
+                    <a id="modal-project-live-url" href="#" target="_blank" class="link-button">> open_live_project</a>
+                    <a id="modal-project-repo-url" href="#" target="_blank" class="link-button">> view_source_code</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

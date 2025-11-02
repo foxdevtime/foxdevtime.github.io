@@ -1,0 +1,38 @@
+[
+  {
+    "id": "duckmanager",
+    "name": "DuckManager - Task manager utility",
+    "icon": "🦆",
+    "filename": "DuckManager-1.0.0.AppImage",
+    "image": "img/duckmanager_screenshot.png",
+    "description": "A unique desktop task manager utility with a playful, duck-themed interface. DuckManager helps you organize your to-do lists and projects in a fun and engaging way. Key features include intuitive task creation, project management, and a quirky 'quack' sound effect upon creating a new project, adding a touch of personality to your productivity workflow. Built using Electron for cross-platform compatibility.",
+    "short_description": "A task manager with a duck-themed twist. Quacks on project creation!",
+    "technologies": ["JS", "CSS", "HTML", "Electron", "Node.js"],
+    "liveUrl": null,
+    "repoUrl": "https://github.com/foxdevtime/duckmanager"
+  },
+  {
+    "id": "roblox_multi_accounts",
+    "name": "[Roblox] Multiple Accounts Launcher",
+    "icon": "🔓",
+    "filename": "RobloxMultipleAccounts.exe",
+    "image": "img/roblox_multi_screenshot.png",
+    "description": "A lightweight C# utility designed to bypass the single-instance limitation of Roblox. This application allows users to launch and run multiple Roblox clients simultaneously on one computer, making it easy to manage several accounts for gaming, trading, or development without needing separate virtual machines or complex workarounds.",
+    "short_description": "Use this app for open more Roblox tabs!",
+    "technologies": ["C#", "Mutex Handling"],
+    "liveUrl": null,
+    "repoUrl": "https://github.com/foxdevtime/RobloxMultipleAccounts"
+  },
+  {
+    "id": "roblox_nuke_remote_system",
+    "name": "[Roblox] Nuke Remote System",
+    "icon": "☢️",
+    "filename": "NukeSystem.rbxm",
+    "image": "img/nuke_remote_screenshot.png",
+    "description": "A powerful and customizable Lua-based modpack for Roblox developers and game administrators. This system allows for the integration of a 'nuke' or server-clearing event within your own Roblox places. It's an excellent tool for demonstrating advanced remote event handling, server-wide effects, and providing a dramatic reset option for private servers or special in-game events.",
+    "short_description": "Modpack for using NUKE in your places in Roblox!",
+    "technologies": ["Lua", "Roblox API"],
+    "liveUrl": null,
+    "repoUrl": "https://github.com/foxdevtime/nuke-remote-system-roblox"
+  }
+]
